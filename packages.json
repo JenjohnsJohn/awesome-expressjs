@@ -1,0 +1,50 @@
+[
+  {
+    "name": "helmet",
+    "category": "expressjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/helmet",
+    "usage": "Set response headers",
+    "install": "npm install helmet"
+  },
+  {
+    "name": "cors",
+    "category": "expressjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/cors",
+    "usage": "Configure browser origins",
+    "install": "npm install cors"
+  },
+  {
+    "name": "express-rate-limit",
+    "category": "expressjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/express-rate-limit",
+    "usage": "Limit request bursts",
+    "install": "npm install express-rate-limit"
+  },
+  {
+    "name": "supertest",
+    "category": "expressjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/supertest",
+    "usage": "Test routes without a fixed port",
+    "install": "npm install supertest"
+  },
+  {
+    "name": "multer",
+    "category": "expressjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/multer",
+    "usage": "Parse multipart uploads",
+    "install": "npm install multer"
+  },
+  {
+    "name": "pino-http",
+    "category": "expressjs",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/pino-http",
+    "usage": "Attach request logging",
+    "install": "npm install pino-http"
+  }
+]
